@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-arabic: "Cairo", sans-serif;
+  
+  /* Moroccan inspired trust-oriented color palettes */
+  --color-morocco-red: #c1272d;
+  --color-atlas-green: #006241;
+  --color-atlas-darkgreen: #004d33;
+  --color-zellige-blue: #005a9c;
+  --color-morocco-gold: #c69214;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #fcfbf7;
+  color: #1c1917;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #c7d2fe;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a5b4fc;
+}

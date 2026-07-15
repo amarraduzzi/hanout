@@ -1,0 +1,6 @@
+{
+  "name": "Hanout WhatsApp Landing Page Generator",
+  "description": "Een minimalistische, mobiel-vriendelijke landingspagina generator voor lokale Marokkaanse winkels om bestellingen via WhatsApp te stroomlijnen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
